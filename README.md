@@ -1,6 +1,21 @@
 # Dynamic Island 0.8.0 für Windhawk auf Windows 11 Pro
 
-Öffne in Windhawk den vorhandenen lokalen Mod, ersetze den gesamten Inhalt durch [dynamic-island-overlay.wh.cpp](dynamic-island-overlay.wh.cpp) und klicke **Compile Mod**. Aktiviere den Mod. Für die erste Verwendung genügt die C++-Datei. Die separate Island Bridge liefert auf Wunsch Windows-Benachrichtigungen.
+## Downloads · Vorschau
+
+**[Windhawk-Mod herunterladen](https://github.com/bayonetta1993-cloud/dynamic-island-windhawk/raw/refs/tags/v0.8.0-preview.1/dynamic-island-overlay.wh.cpp)**
+
+Öffne die Datei mit einem Texteditor, kopiere den gesamten Inhalt in einen lokalen Windhawk-Mod und wähle **Compile Mod**. Aktiviere anschließend den Mod.
+
+Wetter, Medien, Audio, System, Downloads und Zwischenablage können ohne Zertifikat getestet werden. Lass den Benachrichtigungszugriff für diese Vorschau ausgeschaltet. Die signierte Bridge für Windows-Benachrichtigungen steht noch aus.
+
+### Nur für Herausgeber
+
+[Signing-Kit herunterladen (ZIP, 6,8 MB)](https://github.com/bayonetta1993-cloud/dynamic-island-windhawk/raw/refs/tags/v0.8.0-preview.1/downloads/unsigned-signing-kit.zip) · [Anleitung](https://github.com/bayonetta1993-cloud/dynamic-island-windhawk/blob/v0.8.0-preview.1/SIGNING.md)
+
+Das ZIP enthält die unsignierte Bridge und Werkzeuge zur lokalen Signierung. Nutzer des Mods brauchen diese Datei nicht.
+
+SHA-256 des ZIP-Archivs  
+
 
 ## Bedienung
 
