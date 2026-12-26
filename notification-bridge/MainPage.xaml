@@ -1,0 +1,15 @@
+<Page
+    x:Class="IslandNotificationBridge.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer>
+        <StackPanel Margin="24" MaxWidth="580" HorizontalAlignment="Left">
+            <TextBlock Text="Island Notification Bridge" FontSize="26" />
+            <TextBlock Margin="0,12,0,12" TextWrapping="Wrap"
+                       Text="Der Benachrichtigungszugriff wird in den Windhawk-Einstellungen der Dynamic Island verwaltet." />
+            <TextBox x:Name="PackageName" Margin="0,16,0,0" Header="Paketname für manuelle Einrichtung"
+                     IsReadOnly="True" />
+            <TextBlock x:Name="Status" Margin="0,16,0,0" TextWrapping="Wrap" />
+        </StackPanel>
+    </ScrollViewer>
+</Page>

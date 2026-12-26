@@ -1,0 +1,14 @@
+.vs/
+bin/
+obj/
+AppPackages/
+BundleArtifacts/
+artifacts/
+*.user
+*.pfx
+*.p12
+*.key
+*.pem
+*.cer
+*.log
+__pycache__/

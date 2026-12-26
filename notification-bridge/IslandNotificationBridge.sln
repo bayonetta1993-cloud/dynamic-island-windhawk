@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IslandNotificationBridge", "IslandNotificationBridge.csproj", "{90ABCE51-9182-406A-B913-67A263720812}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|x64 = Debug|x64
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {90ABCE51-9182-406A-B913-67A263720812}.Debug|x64.ActiveCfg = Debug|x64
+        {90ABCE51-9182-406A-B913-67A263720812}.Debug|x64.Build.0 = Debug|x64
+        {90ABCE51-9182-406A-B913-67A263720812}.Debug|x64.Deploy.0 = Debug|x64
+    EndGlobalSection
+EndGlobal
