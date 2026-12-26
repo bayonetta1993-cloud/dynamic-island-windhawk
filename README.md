@@ -14,7 +14,9 @@ Wetter, Medien, Audio, System, Downloads und Zwischenablage können ohne Zertifi
 
 Das ZIP enthält die unsignierte Bridge und Werkzeuge zur lokalen Signierung. Nutzer des Mods brauchen diese Datei nicht.
 
-SHA-256 des ZIP-Archivs  
+SHA-256 des ZIP-Archivs
+
+    3227f8d023d8763e648e30b6615fe535ec48ba4cbb394f1fb10d745eda5a8b4d
 
 
 ## Bedienung
