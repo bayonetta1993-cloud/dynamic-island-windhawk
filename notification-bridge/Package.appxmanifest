@@ -1,8 +1,10 @@
 <Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
          xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
          xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3"
-         IgnorableNamespaces="uap uap3">
+         xmlns:mp="http://schemas.microsoft.com/appx/2014/phone/manifest"
+         IgnorableNamespaces="uap uap3 mp">
   <Identity Name="IslandNotificationBridge" Publisher="CN=IslandNotificationBridge" Version="1.3.0.0"/>
+  <mp:PhoneIdentity PhoneProductId="90abce51-9182-406a-b913-67a263720812" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
   <Properties>
     <DisplayName>Island Bridge</DisplayName>
     <PublisherDisplayName>Island Bridge</PublisherDisplayName>
