@@ -1,5 +1,14 @@
 # Windows-Release erstellen
 
+## Schnellstart für den Herausgeber
+
+1. Lade das Artefakt **unsigned-signing-kit** ausschließlich aus einem erfolgreichen, überprüften Build auf dem eigenen Branch **main** herunter. Verwende nie ein Paket aus einem fremden Pull Request. Die mitgelieferten Prüfsummen erkennen beschädigte Dateien, bestätigen aber keine Herkunft.
+2. Entpacke das gesamte Archiv auf deinem dauerhaften Windows-11-PC. Starte **Release.cmd** im Ordner neben **unsigned**. Die Skriptrichtlinie muss das geprüfte Skript zulassen. Visual Studio wird für diesen Weg nicht benötigt.
+3. Fehlt SignTool, bietet der Assistent den Download der Microsoft SDK BuildTools über NuGet an. Prüfsumme und Microsoft-Signatur werden kontrolliert. Bestätige die Fragen nach Prüfung mit **JA**. Der Schlüssel bleibt im persönlichen Windows-Zertifikatsspeicher. Notiere den angezeigten Fingerabdruck unabhängig vom GitHub-Konto.
+4. Im sich öffnenden Ordner liegen die vier Release-Dateien. Folge den Test- und Veröffentlichungsschritten 4 und 5 unten.
+
+## Alternativer lokaler Build aus dem Quellcode
+
 Nur für den Herausgeber. Für die Veröffentlichung muss ein vertrauenswürdiger Windows-PC mit Visual Studio und UWP-C#-Tools, .NET Native, Windows SDK 10.0.22621.0 und SignTool bereitstehen. Die CI erstellt nur ein unsigniertes Testpaket. Der lokale Build kompiliert erneut aus dem geprüften Quellstand.
 
 1. Prüfe den Quellstand. Änderungen am Assistenten mit Python 3 und `python setup/embed.py` einbetten. Bei einer neuen Version auch Release-URL, Manifestversion, Mod-Version und Mindestversion aktualisieren.
