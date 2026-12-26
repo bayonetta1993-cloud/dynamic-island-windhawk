@@ -1,23 +1,18 @@
 # Dynamic Island 0.8.0 für Windhawk auf Windows 11 Pro
 
-## Downloads · Vorschau
+**[Windhawk-Mod herunterladen](https://github.com/bayonetta1993-cloud/dynamic-island-windhawk/releases/download/v0.8.0/dynamic-island-overlay.wh.cpp)** · [Alle Dateien und Prüfsummen](https://github.com/bayonetta1993-cloud/dynamic-island-windhawk/releases/tag/v0.8.0) · [Datenschutz](PRIVACY.md)
 
-**[Windhawk-Mod herunterladen](https://github.com/bayonetta1993-cloud/dynamic-island-windhawk/raw/refs/tags/v0.8.0-preview.1/dynamic-island-overlay.wh.cpp)**
+## Schnellstart
 
-Öffne die Datei mit einem Texteditor, kopiere den gesamten Inhalt in einen lokalen Windhawk-Mod und wähle **Compile Mod**. Aktiviere anschließend den Mod.
+1. Installiere [Windhawk](https://windhawk.net/) und wähle **Create a New Mod**.
+2. Öffne die heruntergeladene `.wh.cpp`-Datei im Texteditor. Kopiere den gesamten Inhalt in den Mod-Editor, klicke **Compile Mod** und aktiviere den Mod.
+3. Bewege die Maus oben in die Bildschirmmitte. Mit dem Mausrad wechselst du zwischen den Widgets.
 
-Wetter, Medien, Audio, System, Downloads und Zwischenablage können ohne Zertifikat getestet werden. Lass den Benachrichtigungszugriff für diese Vorschau ausgeschaltet. Die signierte Bridge für Windows-Benachrichtigungen steht noch aus.
+**Windows-Benachrichtigungen sind optional.** Für alle anderen Widgets reicht die Mod-Datei. Aktiviere für Hinweise den **Benachrichtigungszugriff** in den Mod-Einstellungen. Der Assistent lädt die [Island Bridge 1.3](https://github.com/bayonetta1993-cloud/dynamic-island-windhawk/releases/download/v0.8.0/IslandBridge.zip) herunter. Bei einem Update zuerst **Aus** speichern und erneut aktivieren.
 
-### Nur für Herausgeber
+> Die Bridge ist selbstsigniert. Das Zertifikat gilt für alle Konten auf dem PC und kann auch andere mit diesem Schlüssel signierte Pakete vertrauenswürdig machen. Prüfe vor der Freigabe den SHA-256-Fingerabdruck über eine unabhängige Quelle. Die vollständige Installation auf einem frischen Windows-PC ist noch nicht bestätigt.
 
-[Signing-Kit herunterladen (ZIP, 6,8 MB)](https://github.com/bayonetta1993-cloud/dynamic-island-windhawk/raw/refs/tags/v0.8.0-preview.1/downloads/unsigned-signing-kit.zip) · [Anleitung](https://github.com/bayonetta1993-cloud/dynamic-island-windhawk/blob/v0.8.0-preview.1/SIGNING.md)
-
-Das ZIP enthält die unsignierte Bridge und Werkzeuge zur lokalen Signierung. Nutzer des Mods brauchen diese Datei nicht.
-
-SHA-256 des ZIP-Archivs
-
-    3227f8d023d8763e648e30b6615fe535ec48ba4cbb394f1fb10d745eda5a8b4d
-
+    C908F45456B4077069076FFA5CD192F965AB65DFA264B837EAA1D9DA75DB27F2
 
 ## Bedienung
 
@@ -58,7 +53,7 @@ Der Hintergrund der Startseite kombiniert den Tag/Nacht-Status des Wetterdiensts
 ## 2. Mod installieren und ausprobieren
 
 1. Installiere [Windhawk](https://windhawk.net/) auf Windows 10 ab Version 1809 oder Windows 11. Die SMTC-Sitzungs-API benötigt mindestens Windows 10 1809. Der Quellcode wurde für x64 quergelinkt. Windhawk kompiliert die DLL vor Ort.
-2. Erstelle in Windhawk über **Create a New Mod** einen lokalen Mod. Ersetze den gesamten Vorlagenquelltext durch [dynamic-island-overlay.wh.cpp](dynamic-island-overlay.wh.cpp). Klicke **Compile Mod** und aktiviere den Mod. Der Windhawk-Compiler liefert die C++/WinRT-Header und übernimmt die Bibliotheken aus `@compilerOptions`.
+2. Erstelle in Windhawk über **Create a New Mod** einen lokalen Mod. Ersetze den gesamten Vorlagenquelltext durch [dynamic-island-overlay.wh.cpp](https://github.com/bayonetta1993-cloud/dynamic-island-windhawk/releases/download/v0.8.0/dynamic-island-overlay.wh.cpp). Klicke **Compile Mod** und aktiviere den Mod. Der Windhawk-Compiler liefert die C++/WinRT-Header und übernimmt die Bibliotheken aus `@compilerOptions`.
 3. Berühre den oberen Bildschirmrand und prüfe, ob die Pillenform oberhalb des aktiven Fensters erscheint. Öffne sie per Hover oder Klick. Wechsle die Karte per Tab-Leiste, horizontaler Wischgeste oder Ziehen, horizontalem oder normalem Mausrad. **Strg + Alt + ←/→** gilt optional, solange die Island geöffnet ist. Mit **×** oder Rechtsklick schließt sie. Bei einer laufenden Aktivität bleibt die kompakte Ansicht sichtbar.
 4. Passe unter **Settings** den Monitor, die Offsets und die Animationsdauer an. Bei `primary` gilt der Primärmonitor. `cursor` verwendet den Monitor unter dem Mauszeiger beim Anwenden der Einstellungen. `offsetX` und `offsetY` werden in DIP auf die Arbeitsfläche angewendet. Der horizontale Ausgangspunkt ist die Mitte. Mit `autoExpand` steuerst du das ereignisgesteuerte Aufklappen.
 
@@ -72,7 +67,7 @@ Der Mod zeigt den neuesten passenden Toast mit Appname, Titel, Kurztext und App-
 
 ### Einrichtung ohne Kommandozeile
 
-**Entwicklungsstand.** Die Datei im Quellcode enthält keine Release-Prüfsummen. Eine neue Bridge lässt sich erst mit der erzeugten Mod-Datei aus dem geprüften Release installieren. Die restlichen Widgets funktionieren ohne Bridge. Siehe [Windows-Release erstellen](SIGNING.md) und [Datenschutz](PRIVACY.md).
+Verwende die oben verlinkte Release-Datei. Im Entwicklungsquellcode stehen Platzhalter für die Prüfsummen. Die restlichen Widgets funktionieren ohne Bridge. Siehe [Windows-Release erstellen](SIGNING.md) und [Datenschutz](PRIVACY.md).
 
 1. Kopiere die Mod-Datei aus dem Release in Windhawk und kompiliere sie. Wähle **Benachrichtigungszugriff → Aktivieren und Windows-Freigabe anfragen** und speichere. Zum Wiederholen zuerst **Aus** speichern.
 2. Wähle den GitHub-Download oder die zum Release gehörende lokale IslandBridge.zip. Der Assistent vergleicht die SHA-256-Prüfsumme mit der Mod-Datei.
