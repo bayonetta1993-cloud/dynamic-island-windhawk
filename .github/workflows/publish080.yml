@@ -1,0 +1,21 @@
+name: Verify and stage 0.8.0
+on:
+  push:
+    branches: [release-assets-080]
+permissions:
+  contents: write
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          cd release/0.8.0
+          sha256sum -c SHA256SUMS.txt
+          test "$(sha256sum IslandBridge.zip | cut -d' ' -f1)" = ebf53e81a3566e7e026f6b1ca4df45ece1cafb704330a12a028755eef0b236b2
+          test "$(gh release view v0.8.0 --json isDraft --jq .isDraft)" = true
+          gh release upload v0.8.0 IslandBridge.zip IslandBridge.cer dynamic-island-overlay.wh.cpp SHA256SUMS.txt
+        env:
+          GH_TOKEN: ${{ github.token }}
